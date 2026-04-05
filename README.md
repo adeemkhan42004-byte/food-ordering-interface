@@ -25,4 +25,4 @@ This project is a frontend prototype of an online food ordering system. It allow
 - User authentication
 
 ## Author
-Adeem Khan
+Mohd Adeem Khan
