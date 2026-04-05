@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Food Ordering App</title>
+</head>
+<body>
+
+<h1>Food Menu</h1>
+
+<div>
+  <p>Pizza - ₹200 <button onclick="order(200)">Order</button></p>
+  <p>Burger - ₹100 <button onclick="order(100)">Order</button></p>
+  <p>Pasta - ₹150 <button onclick="order(150)">Order</button></p>
+</div>
+
+<h2>Total: ₹<span id="total">0</span></h2>
+
+<script>
+  let total = 0;
+
+  function order(price) {
+    total += price;
+    document.getElementById("total").innerText = total;
+  }
+</script>
+
+</body>
+</html>
